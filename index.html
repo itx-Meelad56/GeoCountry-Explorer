@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoCountry Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>🌍 GeoCountry Explorer</h1>
+            <p>Discover your location & country details instantly!</p>
+        </header>
+
+        <!-- Button -->
+        <div class="btn-container">
+            <button id="getLocationBtn">
+                <i class="fa-solid fa-location-dot"></i> Detect My Location
+            </button>
+        </div>
+
+        <!-- Country Info Card -->
+        <section class="info-card" style="display:none;">
+            <h2 id="city-country">City, Country</h2>
+
+            <div class="info-row"><strong>State / Region:</strong> <span id="state">--</span></div>
+            <div class="info-row"><strong>Official Name:</strong> <span id="official-name">--</span></div>
+            <div class="info-row"><strong>Capital:</strong> <span id="capital">--</span></div>
+            <div class="info-row"><strong>Borders:</strong> <span id="borders">--</span></div>
+
+            <img src="" alt="Country Flag" id="flag">
+        </section>
+
+        <section class="message" id="message">
+            <p id="message2">Click the button above to reveal your location & country info!</p>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
